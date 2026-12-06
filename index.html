@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>CHC OSA | Membership Photo</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">COLOMBO HINDU COLLEGE – MUTWAL</p>
+    <h1>Prepare your membership photo</h1>
+    <p>Make a 4:5 portrait with a plain blue background for the Old Students’ Association membership form.</p>
+    <p class="privacy"><strong>Private by design:</strong> The photo stays in this browser. The site downloads the processing tools but does not upload your photo.</p>
+    <section aria-labelledby="choose-heading">
+      <h2 id="choose-heading">1. Choose a photo</h2>
+      <p id="photo-help">Choose a JPG or PNG, up to 10 MB. Use a clear photo of yourself facing the camera, with your whole head and both shoulders visible.</p>
+      <input id="photo" type="file" accept="image/jpeg,image/png" aria-describedby="photo-help" disabled>
+      <p id="status" role="status" aria-live="polite">Loading the private photo tools…</p>
+      <noscript>This tool needs JavaScript to prepare the photo in your browser.</noscript>
+    </section>
+    <section id="result" aria-labelledby="review-heading" hidden>
+      <h2 id="review-heading">2. Review and download</h2>
+      <p>Check your head and shoulders are clear and the background has no obvious patches. If not, try another photo.</p>
+      <canvas id="preview" width="480" height="600" role="img" aria-label="Preview of your prepared portrait"></canvas>
+      <p><a id="download" class="button" download="chc-membership-photo.png">Download prepared photo</a></p>
+      <p>Return to the Google Form and upload the downloaded PNG under <strong>Photograph for Membership Identification</strong>.</p>
+    </section>
+  </main>
+</body>
+</html>
